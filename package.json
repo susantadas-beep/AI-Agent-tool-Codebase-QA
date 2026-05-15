@@ -1,0 +1,30 @@
+{
+  "name": "agentic-qa-tool",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "qa": "ts-node ./scripts/runQA.ts",
+    "install-browsers": "playwright install",
+    "postinstall": "playwright install"
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "openai": "4.12.0",
+    "playwright": "1.44.0"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.2",
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.0",
+    "typescript": "5.5.4",
+    "ts-node": "10.9.1",
+    "eslint": "8.57.0",
+    "eslint-config-next": "14.2.5"
+  }
+}
